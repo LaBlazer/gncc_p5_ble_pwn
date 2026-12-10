@@ -43,7 +43,7 @@ PART_SIZE = 0x4A0000
 
 
 def wsl_path(p: str) -> str:
-    """C:\\Users\\x\\y -> /mnt/c/Users/x/y (for calling mksquashfs/unsquashfs through WSL)."""
+    """C:/path/to/repo -> /mnt/c/path/to/repo (for calling mksquashfs/unsquashfs through WSL)."""
     p = os.path.abspath(p)
     drive, rest = os.path.splitdrive(p)
     rest = rest.replace('\\', '/')
