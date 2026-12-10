@@ -1,0 +1,4 @@
+bleak>=0.22
+capstone
+unicorn
+windows-curses ; sys_platform == "win32"
