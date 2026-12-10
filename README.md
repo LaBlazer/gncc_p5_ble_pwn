@@ -12,6 +12,11 @@ persistent access that starts at boot.
 
 Use it only on cameras you own.
 
+> **Other revisions:** the GNCC P5 also exists in an **Ingenic T23N** version. It uses the same BLE
+> provisioning service, frames and CRC, so the protocol layer here applies; its
+> platform‑specific exploit (MIPS payload and addresses) is in `platforms/ingenic_t23n/`,
+> standalone and **not wired into the tool**. See its README if you want to finish that port.
+
 ## Quick start
 
 ```
@@ -109,6 +114,7 @@ longer boots to its app, the serial console is on `ttySAK0` (115200 8N1) on the 
 | `find_cam.py` | locate the camera by scanning for port 23 |
 | `p5_persist.py` | builds the patched app image, verifies, flashes, restores |
 | `gncc_p5_arm.py` | the model‑specific payload (frame layout, shellcode, addresses) |
+| `platforms/ingenic_t23n/` | unfinished Ingenic T23N port (standalone, not wired in) |
 | `docs/DEVICE_FACTS.md` | device, flash layout and procedure details |
 | `firmware/` | stock images for recovery |
 
